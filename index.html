@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дашборд «Панель»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">Панель</div>
+      <nav class="top-nav">
+        <a href="#" class="top-nav__link top-nav__link--active">Статистика</a>
+        <a href="#" class="top-nav__link">Заказы</a>
+        <a href="#" class="top-nav__link">Настройки</a>
+      </nav>
+      <div class="user">
+        <img class="user__avatar" src="img/avatar.jpg" alt="Аватар">
+        <span class="user__name">Надежда</span>
+      </div>
+    </header>
+
+    <!-- Сайдбар -->
+    <aside class="sidebar">
+      <h2 class="sidebar__title">Разделы</h2>
+      <ul class="sidebar__list">
+        <li><a href="#" class="sidebar__link sidebar__link--active">Статистика</a></li>
+        <li><a href="#" class="sidebar__link">Заказы</a></li>
+        <li><a href="#" class="sidebar__link">Настройки</a></li>
+      </ul>
+    </aside>
+
+    <!-- Контент -->
+    <main class="content">
+
+      <!-- 6 виджетов, «Выручка» — featured (span 2) -->
+      <section class="widgets">
+
+        <article class="widget widget--featured">
+          <h3 class="widget__title">Выручка</h3>
+          <p class="widget__value">₽ 1 284 500</p>
+          <p class="widget__hint">+12% за месяц</p>
+        </article>
+
+        <article class="widget">
+          <h3 class="widget__title">Заказы</h3>
+          <p class="widget__value">1 432</p>
+        </article>
+
+        <article class="widget">
+          <h3 class="widget__title">Клиенты</h3>
+          <p class="widget__value">856</p>
+        </article>
+
+        <article class="widget widget--chart">
+          <h3 class="widget__title">Динамика продаж</h3>
+          <img class="widget__chart" src="img/graphic.jpg" alt="График-заглушка">
+        </article>
+
+        <article class="widget">
+          <h3 class="widget__title">Средний чек</h3>
+          <p class="widget__value">₽ 897</p>
+        </article>
+
+        <article class="widget">
+          <h3 class="widget__title">Возвраты</h3>
+          <p class="widget__value">12</p>
+        </article>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 Панель. Все права защищены.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
